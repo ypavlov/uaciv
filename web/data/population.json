@@ -1,0 +1,137 @@
+{
+  "01": {
+    "value": 1967259,
+    "date": "2014-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_14.pdf#page=36"
+  },
+  "05": {
+    "value": 1509515,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=13"
+  },
+  "07": {
+    "value": 1021356,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=14"
+  },
+  "12": {
+    "value": 3096485,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=15"
+  },
+  "14": {
+    "value": 4059372,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=17"
+  },
+  "18": {
+    "value": 1179032,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=21"
+  },
+  "21": {
+    "value": 1244476,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=23"
+  },
+  "23": {
+    "value": 1638462,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=24"
+  },
+  "26": {
+    "value": 1351822,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=25"
+  },
+  "32": {
+    "value": 1795079,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=26"
+  },
+  "35": {
+    "value": 903712,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=28"
+  },
+  "44": {
+    "value": 2102921,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=29"
+  },
+  "46": {
+    "value": 2478133,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=33"
+  },
+  "48": {
+    "value": 1091821,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=35"
+  },
+  "51": {
+    "value": 2351392,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=35"
+  },
+  "53": {
+    "value": 1352283,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=37"
+  },
+  "56": {
+    "value": 1141784,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=38"
+  },
+  "59": {
+    "value": 1035772,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=39"
+  },
+  "61": {
+    "value": 1021713,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=40"
+  },
+  "63": {
+    "value": 2598961,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=41"
+  },
+  "65": {
+    "value": 1001598,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=43"
+  },
+  "68": {
+    "value": 1228829,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=44"
+  },
+  "71": {
+    "value": 1160744,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=45"
+  },
+  "73": {
+    "value": 890457,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=46"
+  },
+  "74": {
+    "value": 959315,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=47"
+  },
+  "80": {
+    "value": 2952301,
+    "date": "2022-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_22.pdf#page=48"
+  },
+  "85": {
+    "value": 385870,
+    "date": "2014-01-01",
+    "source": "https://stat.gov.ua/sites/default/files/2026-09/zb_chnas_14.pdf#page=36"
+  }
+}
